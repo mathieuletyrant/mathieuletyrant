@@ -15,4 +15,5 @@
 - [Spotarr](https://github.com/mathieuletyrant/spotarr) - Share a reel from your iPhone, get the film: an LLM watches and listens, TMDB confirms, Seerr adds it to your library. Self-hosted.
 - [Snug](https://github.com/mathieuletyrant/snug) - 🛋️ A cozy, self-hosted TV series tracker: per-episode progress, Jellyfin webhook, TMDB, PWA.
 - [Lueur](https://github.com/mathieuletyrant/lueur) - 💡 Philips Hue ambilight for Jellyfin: films analyzed once, lights follow the screen.
+- [Quai](https://github.com/mathieuletyrant/quai-app) - 🏮 Your Radarr, Sonarr and Jellyfin, live on your iPhone's Lock Screen. Self-hosted, open source. https://quai.stream
 
